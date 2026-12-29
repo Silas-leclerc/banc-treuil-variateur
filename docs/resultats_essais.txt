@@ -1,0 +1,25 @@
+Exécution locale du programme ST (compilateur STruC++), reliée au modèle Python.
+Exécution dans TwinCAT 3 : non réalisée.
+
+tests/test_modele.py::test_precharge_63_pourcent_a_une_constante_de_temps PASSED [  4%]
+tests/test_modele.py::test_bus_a_vide PASSED                             [  9%]
+tests/test_modele.py::test_charge_tenue_frein_serre PASSED               [ 14%]
+tests/test_modele.py::test_montee_couple_et_puissance PASSED             [ 19%]
+tests/test_modele.py::test_chute_libre_si_variateur_coupe_sans_frein PASSED [ 23%]
+tests/test_modele.py::test_descente_le_hacheur_limite_le_bus PASSED      [ 28%]
+tests/test_modele.py::test_descente_sans_freinage_le_bus_monte PASSED    [ 33%]
+tests/test_modele.py::test_disjoncteur_hta_en_montee_le_bus_s_effondre PASSED [ 38%]
+tests/test_modele.py::test_disjoncteur_hta_en_descente_le_bus_reste_haut PASSED [ 42%]
+tests/test_modele.py::test_thermique_regime_etabli PASSED                [ 47%]
+tests/test_modele.py::test_ventilateur_bloque_echauffement PASSED        [ 52%]
+tests/test_securites.py::test_E01_precharge_avant_pontage PASSED         [ 57%]
+tests/test_securites.py::test_E02_montee_sans_recul_de_la_charge PASSED  [ 61%]
+tests/test_securites.py::test_E03_arret_normal PASSED                    [ 66%]
+tests/test_securites.py::test_E04_descente_normale_sans_defaut PASSED    [ 71%]
+tests/test_securites.py::test_E05_surtension_du_bus PASSED               [ 76%]
+tests/test_securites.py::test_E06_disjoncteur_hta_en_montee PASSED       [ 80%]
+tests/test_securites.py::test_E07_disjoncteur_hta_en_descente PASSED     [ 85%]
+tests/test_securites.py::test_E08_perte_de_refroidissement PASSED        [ 90%]
+tests/test_securites.py::test_E09_acquittement_refuse_si_la_cause_persiste PASSED [ 95%]
+tests/test_securites.py::test_E10_pas_de_redemarrage_intempestif PASSED  [100%]
+============================== 21 passed in 3.10s ==============================
